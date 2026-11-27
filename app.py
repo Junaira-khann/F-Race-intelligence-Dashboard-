@@ -29,7 +29,6 @@ st.subheader("Race Performance & Analytics Dashboard")
 
 # Load your dataset
 df = pd.read_csv("data/f1_race_results.csv")
-st.write("Available columns:", df.columns.tolist())
 
 # Sidebar filters
 st.sidebar.title("RACE CONTROL")
